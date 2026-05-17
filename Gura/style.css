@@ -1,0 +1,71 @@
+/* Import elegant fonts from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Soft pink-to-peach gradient */
+    background: linear-gradient(135deg, #fdf1f4 0%, #f4d5db 100%);
+    background-attachment: fixed; /* Keeps the gradient smooth when scrolling */
+    color: #5c4a52; /* Deep warm gray/plum for readable text */
+    margin: 40px auto;
+    max-width: 900px; /* Keeps the page from getting too wide on big screens */
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif; /* Elegant serif font for headings */
+    color: #b56576; /* Dusty rose color */
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.4rem;
+    margin-top: 0;
+}
+
+section {
+    background: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 30px;
+    border-radius: 15px; /* Soft rounded corners */
+    box-shadow: 0 10px 25px rgba(181, 101, 118, 0.1); /* Gentle pink-tinted shadow */
+    border-top: 4px solid #e5989b; /* Subtle pink accent line at the top */
+}
+
+button {
+    background-color: #e5989b; /* Soft pink button */
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    margin: 8px 5px;
+    border-radius: 25px; /* Pill-shaped buttons */
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth animation for hovering */
+    box-shadow: 0 4px 10px rgba(229, 152, 155, 0.3);
+}
+
+button:hover {
+    background-color: #b56576; /* Darker dusty rose on hover */
+    transform: translateY(-2px); /* Slight lift effect when hovering */
+    box-shadow: 0 6px 15px rgba(181, 101, 118, 0.4);
+}
+
+p {
+    font-size: 15px;
+}
+
+/* Highlights the variables and math outputs */
+strong {
+    color: #b56576; 
+    background-color: #fceced;
+    padding: 2px 8px;
+    border-radius: 5px;
+}
